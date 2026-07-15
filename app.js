@@ -24,10 +24,10 @@ const upload = multer({ storage: storage });
 
 // Create MySQL connection
 const connection = mysql.createConnection({
-    host: 'localhost',
-    user: 'root',
-    password: 'Nachocheese123',
-    database: 'c237_supermarketapp',
+    host: 'c237-asyraf-mysql.mysql.database.azure.com',
+    user: 'c237_007',
+    password: 'c237007@2026!',
+    database: 'c237_supermarketapp_team3',
     port: 3306
 });
 connection.connect((err) => {
